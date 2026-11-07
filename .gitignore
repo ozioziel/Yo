@@ -19,3 +19,6 @@ dist/
 
 # Archivos temporales
 *.log
+
+# Material de planificación (fotos personales y videos de referencia): solo local
+Planificacion/
