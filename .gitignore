@@ -19,3 +19,9 @@ dist/
 
 # Archivos temporales
 *.log
+
+# Material de planificación (fotos personales y videos de referencia): solo local
+Planificacion/
+# Fotos privadas, originales y material de revisión: solo local
+resources-private/
+dist-ssr/

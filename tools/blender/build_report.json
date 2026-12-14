@@ -1,0 +1,467 @@
+{
+ "coffee_bean": {
+  "path": "public/models/industries/coffee_bean.glb",
+  "size": 742428,
+  "tris": 30780,
+  "materials": [
+   "BEAN_INNER",
+   "BEAN_ROAST"
+  ],
+  "nodes": [
+   "bean_right",
+   "bean_left"
+  ],
+  "group": "industries"
+ },
+ "coffee_cup": {
+  "path": "public/models/industries/coffee_cup.glb",
+  "size": 991308,
+  "tris": 48340,
+  "materials": [
+   "CERAMIC_WHITE",
+   "COFFEE",
+   "CREMA"
+  ],
+  "nodes": [
+   "cup",
+   "coffee_liquid",
+   "saucer"
+  ],
+  "group": "industries"
+ },
+ "laptop": {
+  "path": "public/models/services/laptop.glb",
+  "size": 614008,
+  "tris": 21522,
+  "materials": [
+   "ALUMINIUM",
+   "ALUMINIUM_DARK",
+   "CAMERA_LENS",
+   "DISPLAY_BEZEL",
+   "KEYCAP",
+   "RUBBER",
+   "SCREEN",
+   "TRACKPAD"
+  ],
+  "nodes": [
+   "laptop_base",
+   "laptop_keys",
+   "laptop_lid",
+   "laptop_screen"
+  ],
+  "group": "services"
+ },
+ "cinema_camera": {
+  "path": "public/models/services/cinema_camera.glb",
+  "size": 1375812,
+  "tris": 48038,
+  "materials": [
+   "ACCENT_RED",
+   "BODY_PAINT",
+   "LCD_GLASS",
+   "LENS_GLASS",
+   "METAL_BRIGHT",
+   "METAL_DARK",
+   "REEL_ALU",
+   "RUBBER"
+  ],
+  "nodes": [
+   "camera_body",
+   "camera_lens",
+   "camera_glass",
+   "reel_back",
+   "reel_front"
+  ],
+  "group": "services"
+ },
+ "clapper": {
+  "path": "public/models/services/clapper.glb",
+  "size": 164036,
+  "tris": 1806,
+  "materials": [
+   "LABEL",
+   "METAL_BRIGHT",
+   "SLATE_BLACK",
+   "STRIPES"
+  ],
+  "nodes": [
+   "clapper_board",
+   "clapper_label",
+   "clapper_top"
+  ],
+  "group": "services"
+ },
+ "serum_bottle": {
+  "path": "public/models/industries/serum_bottle.glb",
+  "size": 702236,
+  "tris": 25500,
+  "materials": [
+   "CAP_SATIN",
+   "CAP_SATIN_GOLD",
+   "GLASS_CLEAR",
+   "GLASS_PIPETTE",
+   "LABEL",
+   "SERUM"
+  ],
+  "nodes": [
+   "bottle_glass",
+   "bottle_cap",
+   "bottle_pipette",
+   "bottle_label",
+   "bottle_liquid"
+  ],
+  "group": "industries"
+ },
+ "cream_jar": {
+  "path": "public/models/industries/cream_jar.glb",
+  "size": 600452,
+  "tris": 31356,
+  "materials": [
+   "CREAM",
+   "JAR_GLASS",
+   "LID_GOLD",
+   "LID_GOLD_POLISHED"
+  ],
+  "nodes": [
+   "jar_body",
+   "jar_lid"
+  ],
+  "group": "industries"
+ },
+ "frying_pan": {
+  "path": "public/models/industries/frying_pan.glb",
+  "size": 581540,
+  "tris": 21940,
+  "materials": [
+   "PAN_IRON",
+   "PAN_STEEL"
+  ],
+  "nodes": [
+   "pan_body",
+   "pan_handle"
+  ],
+  "group": "industries"
+ },
+ "food_pieces": {
+  "path": "public/models/industries/food_pieces.glb",
+  "size": 993832,
+  "tris": 40536,
+  "materials": [
+   "ASPARAGUS",
+   "ASPARAGUS_TIP",
+   "CALYX",
+   "SEAR_CRUST",
+   "SEAR_SIDE",
+   "TOMATO"
+  ],
+  "nodes": [
+   "food_0",
+   "food_1",
+   "food_2",
+   "food_3",
+   "food_4",
+   "food_5",
+   "food_6"
+  ],
+  "group": "industries"
+ },
+ "database": {
+  "path": "public/models/services/database.glb",
+  "size": 1019276,
+  "tris": 31652,
+  "materials": [
+   "DB_METAL",
+   "DB_METAL_DARK",
+   "DB_METAL_SIDE",
+   "GLOW"
+  ],
+  "nodes": [
+   "db_disk_0",
+   "db_disk_1",
+   "db_disk_2",
+   "db_ring_0",
+   "db_ring_1",
+   "db_ring_2"
+  ],
+  "group": "services"
+ },
+ "padlock": {
+  "path": "public/models/services/padlock.glb",
+  "size": 367016,
+  "tris": 17580,
+  "materials": [
+   "LOCK_BODY",
+   "LOCK_BRASS",
+   "LOCK_CHROME",
+   "LOCK_KEYHOLE"
+  ],
+  "nodes": [
+   "lock_body",
+   "lock_shackle"
+  ],
+  "group": "services"
+ },
+ "cloud": {
+  "path": "public/models/services/cloud.glb",
+  "size": 450700,
+  "tris": 24952,
+  "materials": [
+   "CLOUD_SATIN"
+  ],
+  "nodes": [
+   "cloud"
+  ],
+  "group": "services"
+ },
+ "server_rack": {
+  "path": "public/models/services/server_rack.glb",
+  "size": 544668,
+  "tris": 24900,
+  "materials": [
+   "BLADE_METAL",
+   "HANDLE_CHROME",
+   "LED",
+   "RACK_PAINT",
+   "VENT_BACK",
+   "VENT_FIN"
+  ],
+  "nodes": [
+   "rack_body",
+   "rack_leds"
+  ],
+  "group": "services"
+ },
+ "phone": {
+  "path": "public/models/services/phone.glb",
+  "size": 284324,
+  "tris": 10294,
+  "materials": [
+   "CAMERA_GLASS",
+   "CAMERA_RING",
+   "FLASH",
+   "PHONE_BACK",
+   "PHONE_FRAME",
+   "PHONE_GLASS",
+   "SCREEN"
+  ],
+  "nodes": [
+   "phone_body",
+   "phone_screen"
+  ],
+  "group": "services"
+ },
+ "stylus": {
+  "path": "public/models/services/stylus.glb",
+  "size": 521636,
+  "tris": 26780,
+  "materials": [
+   "BRISTLE",
+   "FERRULE",
+   "INK",
+   "STYLUS_BODY",
+   "STYLUS_GOLD"
+  ],
+  "nodes": [
+   "stylus_body",
+   "stylus_tip"
+  ],
+  "group": "services"
+ },
+ "assistant_orb": {
+  "path": "public/models/services/assistant_orb.glb",
+  "size": 591360,
+  "tris": 30684,
+  "materials": [
+   "GLOW",
+   "ORB_BASE",
+   "ORB_RING",
+   "ORB_SHELL",
+   "ORB_VISOR",
+   "SCREEN"
+  ],
+  "nodes": [
+   "orb_head",
+   "orb_face",
+   "orb_stand"
+  ],
+  "group": "services"
+ },
+ "chat_bubble": {
+  "path": "public/models/services/chat_bubble.glb",
+  "size": 189512,
+  "tris": 9896,
+  "materials": [
+   "BUBBLE_DOT",
+   "BUBBLE_GLOSS"
+  ],
+  "nodes": [
+   "chat_bubble"
+  ],
+  "group": "services"
+ },
+ "penguin_bot": {
+  "path": "public/models/services/penguin_bot.glb",
+  "size": 537464,
+  "tris": 21848,
+  "materials": [
+   "PENGUIN_BLACK",
+   "PENGUIN_EYE",
+   "PENGUIN_ORANGE",
+   "PENGUIN_SATIN"
+  ],
+  "nodes": [
+   "penguin"
+  ],
+  "group": "services"
+ },
+ "browser_frame": {
+  "path": "public/models/services/browser_frame.glb",
+  "size": 124948,
+  "tris": 2626,
+  "materials": [
+   "DOT_0",
+   "DOT_1",
+   "DOT_2",
+   "FRAME_BAR",
+   "FRAME_GLASS",
+   "FRAME_PILL",
+   "SCREEN"
+  ],
+  "nodes": [
+   "frame_glass",
+   "frame_chrome",
+   "frame_screen"
+  ],
+  "group": "services"
+ },
+ "erp_dashboard": {
+  "path": "public/models/services/erp_dashboard.glb",
+  "size": 207972,
+  "tris": 2754,
+  "materials": [
+   "PANEL_GLASS",
+   "SCREEN_0",
+   "SCREEN_1",
+   "SCREEN_2"
+  ],
+  "nodes": [
+   "panel_0",
+   "panel_1",
+   "panel_2"
+  ],
+  "group": "services"
+ },
+ "kettle": {
+  "path": "public/models/industries/kettle.glb",
+  "size": 505888,
+  "tris": 27244,
+  "materials": [
+   "BRUSHED_COPPER",
+   "KETTLE_MATTE_BLACK",
+   "SPOUT_OPENING"
+  ],
+  "nodes": [
+   "kettle",
+   "spout_tip"
+  ],
+  "group": "industries"
+ },
+ "guitar": {
+  "path": "public/models/industries/guitar.glb",
+  "size": 734740,
+  "tris": 14744,
+  "materials": [
+   "BINDING",
+   "FRETBOARD",
+   "FRET_NICKEL",
+   "INLAY",
+   "ROSEWOOD",
+   "SOUNDHOLE",
+   "SPRUCE_TOP",
+   "STRING",
+   "TUNER_CHROME"
+  ],
+  "nodes": [
+   "guitar_body",
+   "guitar_strings"
+  ],
+  "group": "industries"
+ },
+ "vinyl": {
+  "path": "public/models/industries/vinyl.glb",
+  "size": 618016,
+  "tris": 16320,
+  "materials": [
+   "LABEL",
+   "VINYL"
+  ],
+  "nodes": [
+   "vinyl"
+  ],
+  "group": "industries"
+ },
+ "dumbbell": {
+  "path": "public/models/industries/dumbbell.glb",
+  "size": 405828,
+  "tris": 10888,
+  "materials": [
+   "CHROME",
+   "DUMBBELL_ACCENT",
+   "KNURLED_CHROME",
+   "RUBBER_HEAD"
+  ],
+  "nodes": [
+   "dumbbell"
+  ],
+  "group": "industries"
+ },
+ "kettlebell": {
+  "path": "public/models/industries/kettlebell.glb",
+  "size": 758428,
+  "tris": 15484,
+  "materials": [
+   "BRUSHED_STEEL",
+   "POWDER_COAT"
+  ],
+  "nodes": [
+   "kettlebell"
+  ],
+  "group": "industries"
+ },
+ "book_stack": {
+  "path": "public/models/industries/book_stack.glb",
+  "size": 106024,
+  "tris": 2580,
+  "materials": [
+   "BOOK_COVER_0",
+   "BOOK_COVER_1",
+   "BOOK_COVER_2",
+   "BOOK_COVER_3",
+   "BOOK_COVER_4",
+   "BOOK_PAGES",
+   "BOOK_SPINES"
+  ],
+  "nodes": [
+   "book_0",
+   "book_1",
+   "book_2",
+   "book_3",
+   "book_4"
+  ],
+  "group": "industries"
+ },
+ "grad_cap": {
+  "path": "public/models/industries/grad_cap.glb",
+  "size": 339448,
+  "tris": 18372,
+  "materials": [
+   "CAP_CLOTH",
+   "TASSEL_GOLD"
+  ],
+  "nodes": [
+   "grad_cap",
+   "tassel"
+  ],
+  "group": "industries"
+ }
+}
