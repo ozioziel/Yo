@@ -1,0 +1,878 @@
+[
+  {
+    "slug": "workville",
+    "tryUrl": "https://myworkville.com/",
+    "tryVerified": true,
+    "links": [
+      {
+        "label": "Probar WorkVille",
+        "href": "https://myworkville.com/",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:30Z"
+      },
+      {
+        "label": "Código en GitHub",
+        "href": "https://github.com/ozioziel/Workville",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:35Z"
+      },
+      {
+        "label": "Stellar: 1.er lugar entre 46 graduados de Stellar Elite Bolivia",
+        "href": "https://stellar.org/blog/ecosystem/stellar-ambassador-program-september-october-2026",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:31Z"
+      },
+      {
+        "label": "Publicación en LinkedIn",
+        "href": "https://es.linkedin.com/posts/myworkville_workville-freelancers-trabajoremoto-activity-7527487677366104064-k4cI",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:26Z"
+      },
+      {
+        "label": "Contrato escrow en Stellar Testnet",
+        "href": "https://stellar.expert/explorer/testnet/contract/CB42MFK5XZJBXWAHYXI6VCP3N75GQBNPAX77JK6W3ARIRK7N6YKHHUVO",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:31Z"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "/media/projects/workville/preview.mp4",
+        "poster": "/media/projects/workville/poster.webp",
+        "alt": "Recorrido por WorkVille (capturas reales del sitio en testnet)"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/workville/screen-01.webp",
+        "poster": null,
+        "alt": "Portada de WorkVille: pueblo 2D con locales de freelancers"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/workville/screen-02.webp",
+        "poster": null,
+        "alt": "Recorrido por la villa Audiovisual en modo «Solo mirar»"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/workville/screen-03.webp",
+        "poster": null,
+        "alt": "Página «Qué es»: un pueblo en lugar de una lista"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/workville/screen-04.webp",
+        "poster": null,
+        "alt": "Página «Cómo funciona»: pides, entregan, confirmas"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/workville/screen-05.webp",
+        "poster": null,
+        "alt": "Página «Villas»: cuatro villas y una plaza"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/workville/screen-06.webp",
+        "poster": null,
+        "alt": "Página «Comisiones»: 1 %, 3 % y 3 % por etapa"
+      }
+    ],
+    "role": null
+  },
+  {
+    "slug": "tilca-go",
+    "tryUrl": "https://tilcago.bell7738.com/",
+    "tryVerified": true,
+    "links": [
+      {
+        "label": "Probar TilcaGo",
+        "href": "https://tilcago.bell7738.com/",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:31Z"
+      },
+      {
+        "label": "Código en GitHub",
+        "href": "https://github.com/ozioziel/Tilca-Go-",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:29Z"
+      },
+      {
+        "label": "Stellar: ganador de categoría, Stellar Bolivia Ideathon",
+        "href": "https://stellar.org/blog/ecosystem/stellar-ambassador-program-september-october-2026",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:31Z"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "/media/projects/tilca-go/preview.mp4",
+        "poster": "/media/projects/tilca-go/poster.webp",
+        "alt": "Recorrido por TilcaGo: landing, app del turista y app del cajero (testnet)"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/tilca-go/screen-01.webp",
+        "poster": null,
+        "alt": "Landing de TilcaGo con el cotizador USDC → bolivianos"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/tilca-go/screen-02.webp",
+        "poster": null,
+        "alt": "Cómo funciona: del pago digital al efectivo en 4 pasos"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/tilca-go/screen-03.webp",
+        "poster": null,
+        "alt": "Red de cajeros asociados en el mapa"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/tilca-go/screen-04.webp",
+        "poster": null,
+        "alt": "Bloque Stellar: pagos en segundos sin comisión de red"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/tilca-go/screen-05.webp",
+        "poster": null,
+        "alt": "Prototipo navegable: app del turista"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/tilca-go/screen-06.webp",
+        "poster": null,
+        "alt": "Prototipo navegable: app del cajero"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/tilca-go/screen-m01.webp",
+        "poster": null,
+        "alt": "App del turista en móvil: bienvenida"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/tilca-go/screen-m02.webp",
+        "poster": null,
+        "alt": "App del turista en móvil: crear cuenta"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/tilca-go/screen-m03.webp",
+        "poster": null,
+        "alt": "App del cajero en móvil: acceso"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/tilca-go/screen-m04.webp",
+        "poster": null,
+        "alt": "Landing en móvil"
+      }
+    ],
+    "role": null
+  },
+  {
+    "slug": "hyperflow",
+    "tryUrl": null,
+    "tryVerified": false,
+    "links": [
+      {
+        "label": "Código del prototipo en GitHub",
+        "href": "https://github.com/ozioziel/PortalHipermaxi-Frontend",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:28Z"
+      },
+      {
+        "label": "CAINCO: NexoLab gana InnovaHack 2026",
+        "href": "https://www.cainco.org.bo/innovahack-2026-corona-a-nexolab-como-gran-ganador-de-la-segunda-edicion-del-hackathon-mas-importante-de-bolivia/",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:31Z"
+      },
+      {
+        "label": "UPSA: primer lugar general de NexoLab",
+        "href": "https://www.upsa.edu.bo/innovahack-2026-reunio-en-la-upsa-a-talento-joven-boliviano-para-desarrollar-soluciones-tecnologicas-a-desafios-reales/",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:31Z"
+      },
+      {
+        "label": "La Razón (hemeroteca)",
+        "href": "https://hemeroteca.larazon.bo/energias-negocios/2026/06/20/nexolab-talento-joven-que-triunfa-en-la-innovahack-2026/",
+        "status": 521,
+        "checkedAt": "2026-12-14T02:30Z"
+      },
+      {
+        "label": "HyperFlow, etapa 2 (repositorio de equipo)",
+        "href": "https://github.com/daniel69zz/hipermaxi_innova",
+        "status": 404,
+        "checkedAt": "2026-12-14T02:27Z"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "/media/projects/hyperflow/preview.mp4",
+        "poster": "/media/projects/hyperflow/poster.webp",
+        "alt": "Recorrido por el portal simulado y la guía visual de Asistente Maxi"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/hyperflow/screen-01.webp",
+        "poster": null,
+        "alt": "Portal de proveedores simulado con el botón «Hablar con Hiper»"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/hyperflow/screen-02.webp",
+        "poster": null,
+        "alt": "Formulario de solicitud de credenciales"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/hyperflow/screen-03.webp",
+        "poster": null,
+        "alt": "Guía visual paso a paso: datos del proveedor"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/hyperflow/screen-04.webp",
+        "poster": null,
+        "alt": "Guía visual: campo NIT resaltado"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/hyperflow/screen-05.webp",
+        "poster": null,
+        "alt": "Guía visual: encargado de sistemas"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/hyperflow/screen-06.webp",
+        "poster": null,
+        "alt": "Dashboard de trazabilidad (cuenta demo admin)"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/hyperflow/screen-07.webp",
+        "poster": null,
+        "alt": "Panel de interacciones con IA"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/hyperflow/screen-08.webp",
+        "poster": null,
+        "alt": "Ranking de preguntas frecuentes"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/hyperflow/screen-09.webp",
+        "poster": null,
+        "alt": "Lista de productos del proveedor (cuenta demo)"
+      }
+    ],
+    "role": null
+  },
+  {
+    "slug": "lifetime-sentence",
+    "tryUrl": "https://ozioziel.itch.io/lifetime-sentence",
+    "tryVerified": true,
+    "links": [
+      {
+        "label": "Página en itch.io (descargable)",
+        "href": "https://ozioziel.itch.io/lifetime-sentence",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:30Z"
+      },
+      {
+        "label": "Tráiler en YouTube",
+        "href": "https://www.youtube.com/watch?v=tTSK7wsnArw",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:31Z"
+      },
+      {
+        "label": "GUILD Game Jam 2026",
+        "href": "https://itch.io/jam/guild-gam-jam-2026",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:30Z"
+      },
+      {
+        "label": "Resultados: 2.º puesto (LinkedIn de GLM)",
+        "href": "https://es.linkedin.com/posts/global-leadership-makers_guildgamedevjam2026-pixelplay-videojuegosbolivia-activity-7531837682239348736-NjYH",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:26Z"
+      },
+      {
+        "label": "Código en GitHub",
+        "href": "https://github.com/ozioziel/Lifetime-Sentence",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:28Z"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "/media/projects/lifetime-sentence/preview.mp4",
+        "poster": "/media/projects/lifetime-sentence/poster.webp",
+        "alt": "Capturas de Lifetime Sentence publicadas en itch.io"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/lifetime-sentence/screen-01.webp",
+        "poster": null,
+        "alt": "Portada de Lifetime Sentence en itch.io"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/lifetime-sentence/screen-02.webp",
+        "poster": null,
+        "alt": "Captura del juego publicada en itch.io (1)"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/lifetime-sentence/screen-03.webp",
+        "poster": null,
+        "alt": "Captura del juego publicada en itch.io (2)"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/lifetime-sentence/screen-04.webp",
+        "poster": null,
+        "alt": "Captura del juego publicada en itch.io (3)"
+      }
+    ],
+    "role": null
+  },
+  {
+    "slug": "mapia",
+    "tryUrl": null,
+    "tryVerified": false,
+    "links": [
+      {
+        "label": "Código en GitHub",
+        "href": "https://github.com/ozioziel/mapia",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:30Z"
+      },
+      {
+        "label": "API (caída al verificar)",
+        "href": "http://144.22.43.169:3001/api/v1/health",
+        "status": 0,
+        "checkedAt": "2026-12-14T02:26Z",
+        "note": "sin respuesta (conexión rechazada, timeout o certificado inválido)"
+      }
+    ],
+    "media": [],
+    "role": null
+  },
+  {
+    "slug": "penguingraph",
+    "tryUrl": "https://1penguingraph.netlify.app/",
+    "tryVerified": true,
+    "links": [
+      {
+        "label": "Probar PenguinGraph",
+        "href": "https://1penguingraph.netlify.app/",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:26Z"
+      },
+      {
+        "label": "Código en GitHub",
+        "href": "https://github.com/ozioziel/PenguinGraph",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:28Z"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "/media/projects/penguingraph/preview.mp4",
+        "poster": "/media/projects/penguingraph/poster.webp",
+        "alt": "Construyendo un grafo dirigido y ponderado en PenguinGraph"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/penguingraph/screen-01.webp",
+        "poster": null,
+        "alt": "Pantalla de bienvenida de PenguinGraph"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/penguingraph/screen-02.webp",
+        "poster": null,
+        "alt": "Sección Algoritmos: qué es un grafo"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/penguingraph/screen-03.webp",
+        "poster": null,
+        "alt": "Carrusel de teoría de grafos"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/penguingraph/screen-04.webp",
+        "poster": null,
+        "alt": "Editor: vértices añadidos sobre el lienzo"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/penguingraph/screen-05.webp",
+        "poster": null,
+        "alt": "Editor: grafo dirigido y ponderado"
+      }
+    ],
+    "role": null
+  },
+  {
+    "slug": "controlhand",
+    "tryUrl": null,
+    "tryVerified": false,
+    "links": [
+      {
+        "label": "Repositorio colaborativo en GitHub",
+        "href": "https://github.com/Holorololo/ControlHand",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:27Z"
+      }
+    ],
+    "media": [],
+    "role": null
+  },
+  {
+    "slug": "geta",
+    "tryUrl": null,
+    "tryVerified": false,
+    "links": [
+      {
+        "label": "Código en GitHub",
+        "href": "https://github.com/ozioziel/GeTa-Frontend",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:27Z"
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "/media/projects/geta/screen-01.webp",
+        "poster": null,
+        "alt": "Inicio de sesión de GeTa (modo oscuro)"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/geta/screen-02.webp",
+        "poster": null,
+        "alt": "Inicio de sesión de GeTa (modo claro)"
+      }
+    ],
+    "role": null
+  },
+  {
+    "slug": "huellitasfind",
+    "tryUrl": null,
+    "tryVerified": false,
+    "links": [
+      {
+        "label": "Código en GitHub",
+        "href": "https://github.com/ozioziel/HuellitasFind-TecnologiasWeb",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:28Z"
+      },
+      {
+        "label": "Repositorio del equipo",
+        "href": "https://github.com/dan-tats-ozi/HuellitasFind",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:27Z"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "/media/projects/huellitasfind/preview.mp4",
+        "poster": "/media/projects/huellitasfind/poster.webp",
+        "alt": "Recorrido por HuellitasFind (build local del repositorio)"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/huellitasfind/screen-01.webp",
+        "poster": null,
+        "alt": "Inicio con galería de Huellitas"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/huellitasfind/screen-02.webp",
+        "poster": null,
+        "alt": "Formulario de reserva por servicio"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/huellitasfind/screen-03.webp",
+        "poster": null,
+        "alt": "Sección del equipo"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/huellitasfind/screen-04.webp",
+        "poster": null,
+        "alt": "Simulación del circuito Arduino + GPS en Wokwi"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/huellitasfind/screen-m01.webp",
+        "poster": null,
+        "alt": "Inicio en móvil"
+      }
+    ],
+    "role": null
+  },
+  {
+    "slug": "petapult",
+    "tryUrl": null,
+    "tryVerified": false,
+    "links": [],
+    "media": [],
+    "role": null
+  },
+  {
+    "slug": "dawg",
+    "tryUrl": null,
+    "tryVerified": false,
+    "links": [
+      {
+        "label": "Código en GitHub",
+        "href": "https://github.com/ozioziel/dawg",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:29Z"
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "/media/projects/dawg/screen-01.webp",
+        "poster": null,
+        "alt": "Portada de dawg para itch.io (arte del repositorio)"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/dawg/screen-02.webp",
+        "poster": null,
+        "alt": "Arte del cuarto de espera del juego (repositorio)"
+      }
+    ],
+    "role": null
+  },
+  {
+    "slug": "penguin-arcade",
+    "tryUrl": null,
+    "tryVerified": false,
+    "links": [
+      {
+        "label": "Código en GitHub",
+        "href": "https://github.com/ozioziel/PenguinArcade",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:28Z"
+      }
+    ],
+    "media": [],
+    "role": null
+  },
+  {
+    "slug": "pinguino-sabio",
+    "tryUrl": null,
+    "tryVerified": false,
+    "links": [
+      {
+        "label": "Código en GitHub",
+        "href": "https://github.com/ozioziel/Rag-PinguinoSabio",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:28Z"
+      }
+    ],
+    "media": [],
+    "role": null
+  },
+  {
+    "slug": "netscope-tic",
+    "tryUrl": "https://ozioziel.github.io/tic-network-hub/",
+    "tryVerified": true,
+    "links": [
+      {
+        "label": "Probar NetScope TIC",
+        "href": "https://ozioziel.github.io/tic-network-hub/",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:30Z"
+      },
+      {
+        "label": "Código en GitHub",
+        "href": "https://github.com/ozioziel/tic-network-hub",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:30Z"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "/media/projects/netscope-tic/preview.mp4",
+        "poster": "/media/projects/netscope-tic/poster.webp",
+        "alt": "Recorrido por el sitio NetScope TIC"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/netscope-tic/screen-01.webp",
+        "poster": null,
+        "alt": "Inicio del sitio NetScope TIC (Departamento de Redes)"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/netscope-tic/screen-02.webp",
+        "poster": null,
+        "alt": "Sección Scrum"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/netscope-tic/screen-03.webp",
+        "poster": null,
+        "alt": "Sección MBTI"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/netscope-tic/screen-04.webp",
+        "poster": null,
+        "alt": "Organigrama"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/netscope-tic/screen-05.webp",
+        "poster": null,
+        "alt": "Descripción de puestos"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/netscope-tic/screen-06.webp",
+        "poster": null,
+        "alt": "Modo claro"
+      }
+    ],
+    "role": null
+  },
+  {
+    "slug": "stellar-build",
+    "tryUrl": null,
+    "tryVerified": false,
+    "links": [
+      {
+        "label": "Código en GitHub",
+        "href": "https://github.com/ozioziel/Stellar-Build",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:29Z"
+      }
+    ],
+    "media": [],
+    "role": null
+  },
+  {
+    "slug": "mathville",
+    "tryUrl": null,
+    "tryVerified": false,
+    "links": [
+      {
+        "label": "UCB: 2.º lugar, Primer Ciclo, XXI Feria Universitaria 2024",
+        "href": "https://lpz.ucb.edu.bo/xxi-feria-universitaria-de-ciencia-y-tecnologia-ing-roberto-carranza-estivariz-2024/",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:30Z"
+      }
+    ],
+    "media": [],
+    "role": null
+  },
+  {
+    "slug": "seedfi",
+    "tryUrl": null,
+    "tryVerified": false,
+    "links": [],
+    "media": [],
+    "role": null
+  },
+  {
+    "slug": "montuno",
+    "tryUrl": "https://jukora.oziel.dev/",
+    "tryVerified": true,
+    "links": [
+      {
+        "label": "Probar Montuno",
+        "href": "https://jukora.oziel.dev/",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:30Z"
+      },
+      {
+        "label": "Código en GitHub",
+        "href": "https://github.com/ozioziel/Montuno",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:28Z"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "/media/projects/montuno/preview.mp4",
+        "poster": "/media/projects/montuno/poster.webp",
+        "alt": "Recorrido por Montuno (testnet, catálogo DEMO)"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/montuno/screen-01.webp",
+        "poster": null,
+        "alt": "Inicio de Montuno: compra por WhatsApp sin pagar a ciegas"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/montuno/screen-02.webp",
+        "poster": null,
+        "alt": "Recorrido: el trato empieza en WhatsApp"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/montuno/screen-03.webp",
+        "poster": null,
+        "alt": "Recorrido: todo claro antes de pagar"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/montuno/screen-04.webp",
+        "poster": null,
+        "alt": "Explorar catálogo de proveedores"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/montuno/screen-05.webp",
+        "poster": null,
+        "alt": "Armar negocio: ¿qué necesita tu negocio?"
+      }
+    ],
+    "role": null
+  },
+  {
+    "slug": "gold2life",
+    "tryUrl": "https://gold2life.bell7738.com/",
+    "tryVerified": true,
+    "links": [
+      {
+        "label": "Probar Gold2Life",
+        "href": "https://gold2life.bell7738.com/",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:30Z"
+      },
+      {
+        "label": "Código en GitHub",
+        "href": "https://github.com/ozioziel/Good4Gold---Frontend",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:27Z"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "/media/projects/gold2life/preview.mp4",
+        "poster": "/media/projects/gold2life/poster.webp",
+        "alt": "Recorrido por Gold2Life (datos DEMO, testnet)"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/gold2life/screen-01.webp",
+        "poster": null,
+        "alt": "Inicio narrativo 3D: el valor del oro"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/gold2life/screen-02.webp",
+        "poster": null,
+        "alt": "Recorrido: Bolivia vista desde el espacio"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/gold2life/screen-03.webp",
+        "poster": null,
+        "alt": "Mapa comunitario de la cuenca del Beni"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/gold2life/screen-04.webp",
+        "poster": null,
+        "alt": "Laboratorio con globo satelital y capas"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/gold2life/screen-05.webp",
+        "poster": null,
+        "alt": "Infórmate: cartas con fuente"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/gold2life/screen-06.webp",
+        "poster": null,
+        "alt": "Donaciones con escrow en testnet"
+      }
+    ],
+    "role": null
+  },
+  {
+    "slug": "savia",
+    "tryUrl": null,
+    "tryVerified": false,
+    "links": [
+      {
+        "label": "Código en GitHub",
+        "href": "https://github.com/ozioziel/Savia",
+        "status": 200,
+        "checkedAt": "2026-12-14T02:29Z"
+      },
+      {
+        "label": "Despliegue (no usable al verificar)",
+        "href": "https://savia.oziel.dev",
+        "status": 0,
+        "checkedAt": "2026-12-14T02:30Z",
+        "note": "sin respuesta (conexión rechazada, timeout o certificado inválido)"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "/media/projects/savia/preview.mp4",
+        "poster": "/media/projects/savia/poster.webp",
+        "alt": "Recorrido por la demo local de Savia (Solana Devnet / modo demo)"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/savia/screen-01.webp",
+        "poster": null,
+        "alt": "Inicio de Savia: el local 3D se construye"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/savia/screen-02.webp",
+        "poster": null,
+        "alt": "Recorrido: precios reales con su fuente"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/savia/screen-03.webp",
+        "poster": null,
+        "alt": "Recorrido: el pago espera a que llegue"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/savia/screen-04.webp",
+        "poster": null,
+        "alt": "Cierre del recorrido"
+      },
+      {
+        "type": "image",
+        "src": "/media/projects/savia/screen-05.webp",
+        "poster": null,
+        "alt": "Entrar con cuenta de demostración"
+      }
+    ],
+    "role": null
+  }
+]
