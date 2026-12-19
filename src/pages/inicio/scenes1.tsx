@@ -77,10 +77,10 @@ export function Intro() {
       <div className="in-o" aria-hidden="true">
         O
       </div>
-      <figure className="in-fig" aria-hidden="true">
-        <img src={PORTRAIT_CUTOUT.src} alt="" width={966} height={983} fetchPriority="high" />
-        <span className="in-holo" style={{ ['--cut' as string]: `url(${PORTRAIT_CUTOUT.src})` }} />
-        <span className="in-scan" style={{ ['--cut' as string]: `url(${PORTRAIT_CUTOUT.src})` }} />
+      <figure className="in-fig">
+        <img src={PORTRAIT_CUTOUT.src} alt={PORTRAIT_CUTOUT.alt} width={966} height={983} fetchPriority="high" />
+        <span className="in-holo" aria-hidden="true" style={{ ['--cut' as string]: `url(${PORTRAIT_CUTOUT.src})` }} />
+        <span className="in-scan" aria-hidden="true" style={{ ['--cut' as string]: `url(${PORTRAIT_CUTOUT.src})` }} />
       </figure>
       <div className="in-copy">
         <h1 className="in-title">

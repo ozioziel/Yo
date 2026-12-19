@@ -31,10 +31,11 @@ const abs = (src: string) => (src.startsWith('http') ? src : `${SITE_URL}${src}`
 export function sitemapImages(url: string): SitemapImage[] {
   const path = normalizePath(url);
   const confirmed = PHOTOS.filter(p => p.verification === 'confirmada');
-  const portraits = confirmed.filter(p => p.category === 'retrato');
+  // only the portraits that the Inicio really shows
+  const portraits = confirmed.filter(p => p.id === 'retrato-01' || p.id === 'retrato-01-recorte');
   const og: SitemapImage = { loc: OG_IMAGE, title: 'Oziel Rodman Ramos Torrez', caption: 'Oziel Ramos Torrez · desarrollador full stack, páginas web y edición de video' };
-  if (path === '/') return [og, ...portraits.slice(0, 2).map(p => ({ loc: abs(p.src), title: 'Oziel Ramos Torrez', caption: p.alt }))];
-  if (path === '/sobre-mi') return confirmed.map(p => ({ loc: abs(p.src), title: `Oziel Ramos Torrez · ${p.event}`, caption: p.alt }));
+  if (path === '/') return [og, ...portraits.map(p => ({ loc: abs(p.src), title: 'Oziel Ramos Torrez', caption: p.alt }))];
+  if (path === '/sobre-mi') return confirmed.filter(p => p.id !== 'retrato-01-duotono').map(p => ({ loc: abs(p.src), title: `Oziel Ramos Torrez · ${p.event}`, caption: p.alt }));
   if (path === '/proyectos')
     return PROJECTS.flatMap(pr =>
       pr.media

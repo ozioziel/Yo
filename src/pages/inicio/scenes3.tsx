@@ -98,7 +98,7 @@ export function Awards() {
           <figure key={ph.id} className={`aw-clip aw-clip-${i}`} ref={el => {
                   clips.current[i] = el;
                 }}>
-            <img src={ph.srcset[0]?.src ?? ph.src} alt={ph.alt} loading="lazy" width={ph.width} height={ph.height} />
+            <img src={ph.src} srcSet={ph.srcsetAttr} sizes="(max-width: 700px) 92vw, 400px" alt={ph.alt} loading="lazy" width={ph.width} height={ph.height} />
             <figcaption>{ph.event}</figcaption>
             <i className="aw-tape" />
           </figure>

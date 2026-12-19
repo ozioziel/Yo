@@ -87,3 +87,7 @@ npx vite preview --port 4173   # http://localhost:4173 (versión de producción)
 - Relax Zone: botón «Volver» fijo abajo a la izquierda con el estilo del botón «Ver portafolio» original
   (`src/pages/RelaxBack.tsx`, montado desde `App.tsx`; el juego no se tocó).
 - Build completo OK (13 URLs, 275 .gz). Pendiente: enlaces o archivos de los videos de pitches.
+- 2026-12-19: SEO de imágenes: el retrato del Inicio tiene alt y deja de estar oculto; galería y recortes usan la
+  misma URL que el sitemap; `Person.image` lista los 3 retratos; los fondos y sprites de la Relax Zone llevan
+  `X-Robots-Tag: noindex`; `www` redirige a oziel.dev; `nginx -t` corre en el Dockerfile. Build OK (13 URLs).
+  `nginx.conf` sin probar en local: se valida en el build de GitHub.

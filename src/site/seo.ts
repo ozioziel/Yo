@@ -1,5 +1,6 @@
 import { PERSON, SAME_AS, SITE_URL } from '../data/contact';
 import { SERVICES, serviceBySlug } from '../data/services';
+import { PHOTOS } from '../data/photoIndex';
 
 /**
  * One table of head metadata per public route. Used by the client (navigation)
@@ -22,6 +23,19 @@ export const OG_IMAGE = `${SITE_URL}/og-oziel-ramos-torrez.jpg`;
 const PERSON_ID = `${SITE_URL}/#person`;
 const WEBSITE_ID = `${SITE_URL}/#website`;
 
+/** Portraits of Oziel, with the same URLs the pages and the sitemap use. */
+const portraitsLd = () =>
+  PHOTOS.filter(p => /^retrato-0\d$/.test(p.id) && p.verification === 'confirmada').map(p => ({
+    '@type': 'ImageObject',
+    '@id': `${SITE_URL}${p.src}`,
+    url: `${SITE_URL}${p.src}`,
+    contentUrl: `${SITE_URL}${p.src}`,
+    width: p.width,
+    height: p.height,
+    name: 'Oziel Rodman Ramos Torrez',
+    caption: p.alt,
+  }));
+
 export const personLd = () => ({
   '@type': 'Person',
   '@id': PERSON_ID,
@@ -30,7 +44,7 @@ export const personLd = () => ({
   familyName: PERSON.familyName,
   alternateName: PERSON.alternateNames,
   url: `${SITE_URL}/sobre-mi`,
-  image: PORTRAIT_URL,
+  image: portraitsLd(),
   jobTitle: 'Desarrollador de software full stack',
   description:
     'Desarrollador de software full stack de La Paz, Bolivia: páginas web, software a medida, diseño UI/UX, edición de video, backend, cloud y chatbots con IA.',
@@ -127,10 +141,10 @@ export function routeMeta(pathname: string): RouteMeta {
           url: `${SITE_URL}/sobre-mi`,
           name: 'Sobre mí · Oziel Rodman Ramos Torrez',
           inLanguage: 'es',
-          dateModified: '2026-12-13',
+          dateModified: '2026-12-19',
           isPartOf: { '@id': WEBSITE_ID },
           mainEntity: { '@id': PERSON_ID },
-          primaryImageOfPage: { '@type': 'ImageObject', contentUrl: PORTRAIT_URL, creditText: 'Oziel Rodman Ramos Torrez', creator: { '@id': PERSON_ID } },
+          primaryImageOfPage: { '@id': PORTRAIT_URL },
         },
         personLd(),
         breadcrumb([['Inicio', '/'], ['Sobre mí', '/sobre-mi']]),
