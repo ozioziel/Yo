@@ -29,8 +29,17 @@ export default function PersonalGallery() {
         {photos.map((ph, i) => (
           <li key={ph.id} className="pg-item" data-shape={ph.width > ph.height * 1.2 ? 'wide' : ph.height > ph.width * 1.2 ? 'tall' : 'square'}>
             <button type="button" onClick={() => setOpen(i)} aria-label={`Ampliar: ${ph.alt}`}>
-              <img src={ph.srcset[0]?.src ?? ph.src} width={ph.width} height={ph.height} alt={ph.alt} loading="lazy" decoding="async" />
-              <span className="pg-cap">{ph.event}</span>
+              <img
+                src={ph.src}
+                srcSet={ph.srcsetAttr}
+                sizes="(max-width: 700px) 92vw, 400px"
+                width={ph.width}
+                height={ph.height}
+                alt={ph.alt}
+                loading="lazy"
+                decoding="async"
+              />
+              <span className="pg-cap">{ph.category === 'retrato' ? 'Oziel Rodman Ramos Torrez' : ph.event}</span>
             </button>
           </li>
         ))}
